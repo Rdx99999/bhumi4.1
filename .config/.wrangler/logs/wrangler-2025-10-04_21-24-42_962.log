@@ -1,0 +1,235 @@
+
+--- 2025-10-04T21:24:43.234Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-10-04_21-24-42_962.log"
+---
+
+--- 2025-10-04T21:24:43.234Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759613083234,"properties":{"amplitude_session_id":1759613083230,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["l","local","port"],"argsCombination":"l, local, port","command":"wrangler dev","args":{"port":8000,"local":true,"l":true,"xRemoteBindings":true,"latest":true,"noBundle":false,"remote":false,"r":false,"testScheduled":false,"xVectorizeBindToProd":false,"xImagesLocalMode":false,"script":"<REDACTED>"}}}
+---
+
+--- 2025-10-04T21:24:43.249Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-04T21:24:43.249Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-04T21:24:44.005Z log
+
+ ⛅️ wrangler 4.40.3 (update available 4.42.0)
+─────────────────────────────────────────────
+---
+
+--- 2025-10-04T21:24:44.107Z log
+Using vars defined in .dev.vars
+---
+
+--- 2025-10-04T21:24:44.109Z log
+Your Worker has access to the following bindings:
+---
+
+--- 2025-10-04T21:24:44.109Z log
+Binding                                                    Resource                  Mode
+---
+
+--- 2025-10-04T21:24:44.110Z log
+env.DB (bhumi_consultancy_db)                              D1 Database               local
+---
+
+--- 2025-10-04T21:24:44.110Z log
+env.API_CODE ("(hidden)")                                  Environment Variable      local
+---
+
+--- 2025-10-04T21:24:44.110Z log
+env.CLOUDFLARE_WORKER_API_CODE ("(hidden)")                Environment Variable      local
+---
+
+--- 2025-10-04T21:24:44.110Z log
+env.ENVIRONMENT ("(hidden)")                               Environment Variable      local
+---
+
+--- 2025-10-04T21:24:44.110Z log
+
+---
+
+--- 2025-10-04T21:24:44.497Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-10-04T21:24:44.497Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-10-04T21:24:44.498Z log
+⎔ Starting local server...
+---
+
+--- 2025-10-04T21:24:45.488Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-10-04T21:24:45.511Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadComplete","proxyData":{"userWorkerUrl":{"protocol":"http:","hostname":"127.0.0.1","port":"45147"},"userWorkerInspectorUrl":{"protocol":"ws:","hostname":"127.0.0.1","port":"44581","pathname":"/core:user:bhumi-consultancy-worker"},"userWorkerInnerUrlOverrides":{"protocol":"http:"},"headers":{"MF-Proxy-Shared-Secret":"48d7c861-1357-40f1-8dc8-c55dbe894eb1"},"liveReload":false,"proxyLogsToController":false}}
+---
+
+--- 2025-10-04T21:24:45.516Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.executionContextCreated',
+  params: {
+    context: {
+      id: 462045825,
+      origin: '',
+      name: 'Worker',
+      uniqueId: '1816280056386433192.803592167409949422'
+    }
+  }
+}
+---
+
+--- 2025-10-04T21:24:45.584Z debug
+[InspectorProxyWorker] reconnectRuntimeWebSocket
+---
+
+--- 2025-10-04T21:24:45.589Z debug
+[InspectorProxyWorker] NEW RUNTIME WEBSOCKET http://127.0.0.1:44581/core:user:bhumi-consultancy-worker
+---
+
+--- 2025-10-04T21:24:45.591Z debug
+[InspectorProxyWorker] SEND TO DEVTOOLS {"method":"Runtime.executionContextsCleared"}
+---
+
+--- 2025-10-04T21:24:45.597Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET OPENED
+---
+
+--- 2025-10-04T21:24:45.598Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.enable","id":100000001}
+---
+
+--- 2025-10-04T21:24:45.600Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Debugger.enable","id":100000002}
+---
+
+--- 2025-10-04T21:24:45.601Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Network.enable","id":100000003}
+---
+
+--- 2025-10-04T21:24:45.602Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000001, result: {} }
+---
+
+--- 2025-10-04T21:24:45.607Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '3',
+    url: 'file:///home/runner/workspace/cloudflare-worker/.wrangler/tmp/dev-DG7U0L/worker.js',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 4111,
+    endColumn: 96,
+    executionContextId: 462045825,
+    hash: '62f729136c4ca8054fb715f4814f6d8d6ded4969225bfd64c7c36de4d096fc06',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: 'worker.js.map',
+    hasSourceURL: true,
+    isModule: true,
+    length: 162785,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'worker.js'
+  }
+}
+---
+
+--- 2025-10-04T21:24:45.609Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '4',
+    url: 'cloudflare-internal:d1-api',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 394,
+    endColumn: 0,
+    executionContextId: 462045825,
+    hash: '82da6acf1421d257117bf27991473bcf96209897928f2334275954c01bdc1222',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 15280,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'cloudflare-internal:d1-api'
+  }
+}
+---
+
+--- 2025-10-04T21:24:45.610Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  id: 100000002,
+  result: { debuggerId: '-9160526429691525854.-5614208167466126282' }
+}
+---
+
+--- 2025-10-04T21:24:45.611Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000003, method: 'Network.enable', result: {} }
+---
+
+--- 2025-10-04T21:24:54.138Z debug
+DevEnv teardown beginning...
+---
+
+--- 2025-10-04T21:24:54.138Z debug
+ConfigController teardown beginning...
+---
+
+--- 2025-10-04T21:24:54.139Z debug
+BundlerController teardown beginning...
+---
+
+--- 2025-10-04T21:24:54.145Z debug
+LocalRuntimeController teardown beginning...
+---
+
+--- 2025-10-04T21:24:54.146Z log
+⎔ Shutting down local server...
+---
+
+--- 2025-10-04T21:24:54.147Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-10-04T21:24:54.147Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-10-04T21:24:54.147Z debug
+ProxyController teardown beginning...
+---
+
+--- 2025-10-04T21:24:54.147Z debug
+ConfigController teardown complete
+---
+
+--- 2025-10-04T21:24:54.302Z debug
+BundlerController teardown complete
+---
+
+--- 2025-10-04T21:24:54.306Z debug
+ProxyController teardown complete
+---
+
+--- 2025-10-04T21:24:54.326Z debug
+LocalRuntimeController teardown complete
+---
+
+--- 2025-10-04T21:24:54.327Z debug
+DevEnv teardown complete
+---
+
+--- 2025-10-04T21:24:54.332Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command completed","timestamp":1759613094332,"properties":{"amplitude_session_id":1759613083230,"amplitude_event_id":1,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["l","local","port"],"argsCombination":"l, local, port","command":"wrangler dev","args":{"port":8000,"local":true,"l":true,"xRemoteBindings":true,"latest":true,"noBundle":false,"remote":false,"r":false,"testScheduled":false,"xVectorizeBindToProd":false,"xImagesLocalMode":false,"script":"<REDACTED>"},"durationMs":11128,"durationSeconds":11.128,"durationMinutes":0.18546666666666667}}
+---

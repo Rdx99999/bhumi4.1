@@ -1,0 +1,137 @@
+
+--- 2025-10-02T16:43:45.737Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-10-02_16-43-45_396.log"
+---
+
+--- 2025-10-02T16:43:45.737Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759423425736,"properties":{"amplitude_session_id":1759423425734,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"argsUsed":["local"],"argsCombination":"local","command":"wrangler d1 migrations apply","args":{"local":true,"xRemoteBindings":true,"preview":false,"database":"<REDACTED>"}}}
+---
+
+--- 2025-10-02T16:43:45.757Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T16:43:45.757Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T16:43:45.805Z log
+
+ ⛅️ wrangler 4.40.3 (update available 4.41.0)
+─────────────────────────────────────────────
+---
+
+--- 2025-10-02T16:43:45.835Z log
+🌀 Executing on local database bhumi_consultancy_db (f272169f-61c5-ab0e-ef21-0fc95e193d10) from .wrangler/state/v3/d1:
+---
+
+--- 2025-10-02T16:43:45.835Z log
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+---
+
+--- 2025-10-02T16:43:46.590Z log
+🚣 1 command executed successfully.
+---
+
+--- 2025-10-02T16:43:46.591Z log
+🌀 Executing on local database bhumi_consultancy_db (f272169f-61c5-ab0e-ef21-0fc95e193d10) from .wrangler/state/v3/d1:
+---
+
+--- 2025-10-02T16:43:46.591Z log
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+---
+
+--- 2025-10-02T16:43:47.228Z log
+🚣 1 command executed successfully.
+---
+
+--- 2025-10-02T16:43:47.231Z log
+Migrations to be applied:
+---
+
+--- 2025-10-02T16:43:47.244Z log
+┌────────────────────────────────────┐
+│ name                               │
+├────────────────────────────────────┤
+│ add_participant_auth.sql           │
+├────────────────────────────────────┤
+│ fix_participant_schema.sql         │
+├────────────────────────────────────┤
+│ add_otp_verification.sql           │
+├────────────────────────────────────┤
+│ 0004_add_test_sessions.sql         │
+├────────────────────────────────────┤
+│ 0005_otp_security_improvements.sql │
+├────────────────────────────────────┤
+│ 0006_add_security_events_table.sql │
+├────────────────────────────────────┤
+│ 0007_add_browser_fingerprint.sql   │
+├────────────────────────────────────┤
+│ 0008_fix_test_sessions_schema.sql  │
+└────────────────────────────────────┘
+---
+
+--- 2025-10-02T16:43:47.244Z log
+? About to apply 8 migration(s)
+Your database may not be available to serve requests during the migration, continue?
+---
+
+--- 2025-10-02T16:43:47.245Z log
+🤖 Using fallback value in non-interactive context: yes
+---
+
+--- 2025-10-02T16:43:47.245Z log
+🌀 Executing on local database bhumi_consultancy_db (f272169f-61c5-ab0e-ef21-0fc95e193d10) from .wrangler/state/v3/d1:
+---
+
+--- 2025-10-02T16:43:47.245Z log
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+---
+
+--- 2025-10-02T16:43:47.764Z log
+┌────────────────────────────────────┬────────┐
+│ name                               │ status │
+├────────────────────────────────────┼────────┤
+│ add_participant_auth.sql           │ ❌     │
+├────────────────────────────────────┼────────┤
+│ fix_participant_schema.sql         │ 🕒️    │
+├────────────────────────────────────┼────────┤
+│ add_otp_verification.sql           │ 🕒️    │
+├────────────────────────────────────┼────────┤
+│ 0004_add_test_sessions.sql         │ 🕒️    │
+├────────────────────────────────────┼────────┤
+│ 0005_otp_security_improvements.sql │ 🕒️    │
+├────────────────────────────────────┼────────┤
+│ 0006_add_security_events_table.sql │ 🕒️    │
+├────────────────────────────────────┼────────┤
+│ 0007_add_browser_fingerprint.sql   │ 🕒️    │
+├────────────────────────────────────┼────────┤
+│ 0008_fix_test_sessions_schema.sql  │ 🕒️    │
+└────────────────────────────────────┴────────┘
+---
+
+--- 2025-10-02T16:43:47.826Z error
+✘ [ERROR] Migration add_participant_auth.sql failed with the following errors:
+
+
+---
+
+--- 2025-10-02T16:43:47.827Z log
+
+---
+
+--- 2025-10-02T16:43:47.829Z error
+✘ [ERROR] duplicate column name: username: SQLITE_ERROR
+
+
+---
+
+--- 2025-10-02T16:43:47.829Z debug
+Error: duplicate column name: username: SQLITE_ERROR
+    at Object.handler (/home/runner/workspace/node_modules/wrangler/wrangler-dist/cli.js:154333:19)
+    at async Object.handler (/home/runner/workspace/node_modules/wrangler/wrangler-dist/cli.js:152599:7)
+---
+
+--- 2025-10-02T16:43:47.830Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command errored","timestamp":1759423427830,"properties":{"amplitude_session_id":1759423425734,"amplitude_event_id":1,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"argsUsed":["local"],"argsCombination":"local","command":"wrangler d1 migrations apply","args":{"local":true,"xRemoteBindings":true,"preview":false,"database":"<REDACTED>"},"durationMs":2120,"durationSeconds":2.12,"durationMinutes":0.035333333333333335,"errorType":"UserError"}}
+---

@@ -1,0 +1,384 @@
+
+--- 2025-10-02T11:23:12.299Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-10-02_11-23-11_462.log"
+---
+
+--- 2025-10-02T11:23:12.299Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759404192299,"properties":{"amplitude_session_id":1759404192294,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["l","local","port"],"argsCombination":"l, local, port","command":"wrangler dev","args":{"port":8000,"local":true,"l":true,"xRemoteBindings":true,"latest":true,"noBundle":false,"remote":false,"r":false,"testScheduled":false,"xVectorizeBindToProd":false,"xImagesLocalMode":false,"script":"<REDACTED>"}}}
+---
+
+--- 2025-10-02T11:23:12.364Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T11:23:12.364Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T11:23:12.450Z log
+
+ ⛅️ wrangler 4.40.3
+───────────────────
+---
+
+--- 2025-10-02T11:23:12.648Z debug
+local dev variables file not found at ".dev.vars". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T11:23:12.649Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T11:23:12.649Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T11:23:12.650Z log
+Your Worker has access to the following bindings:
+---
+
+--- 2025-10-02T11:23:12.651Z log
+Binding                            Resource         Mode
+---
+
+--- 2025-10-02T11:23:12.651Z log
+env.DB (bhumi_consultancy_db)      D1 Database      local
+---
+
+--- 2025-10-02T11:23:12.651Z log
+
+---
+
+--- 2025-10-02T11:23:13.271Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-10-02T11:23:13.271Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-10-02T11:23:13.276Z log
+⎔ Starting local server...
+---
+
+--- 2025-10-02T11:23:13.469Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-10-02T11:23:14.455Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadComplete","proxyData":{"userWorkerUrl":{"protocol":"http:","hostname":"127.0.0.1","port":"41819"},"userWorkerInspectorUrl":{"protocol":"ws:","hostname":"127.0.0.1","port":"45323","pathname":"/core:user:bhumi-consultancy-worker"},"userWorkerInnerUrlOverrides":{"protocol":"http:"},"headers":{"MF-Proxy-Shared-Secret":"0a7229c4-8684-461a-85ea-b1f80358f8b2"},"liveReload":false,"proxyLogsToController":false}}
+---
+
+--- 2025-10-02T11:23:14.457Z debug
+[InspectorProxyWorker] reconnectRuntimeWebSocket
+---
+
+--- 2025-10-02T11:23:14.458Z debug
+[InspectorProxyWorker] NEW RUNTIME WEBSOCKET http://127.0.0.1:45323/core:user:bhumi-consultancy-worker
+---
+
+--- 2025-10-02T11:23:14.460Z debug
+[InspectorProxyWorker] SEND TO DEVTOOLS {"method":"Runtime.executionContextsCleared"}
+---
+
+--- 2025-10-02T11:23:14.485Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET OPENED
+---
+
+--- 2025-10-02T11:23:14.486Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.enable","id":100000001}
+---
+
+--- 2025-10-02T11:23:14.487Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Debugger.enable","id":100000002}
+---
+
+--- 2025-10-02T11:23:14.488Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Network.enable","id":100000003}
+---
+
+--- 2025-10-02T11:23:14.554Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '3',
+    url: 'file:///home/runner/workspace/cloudflare-worker/.wrangler/tmp/dev-Y9EGGK/worker.js',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 2988,
+    endColumn: 96,
+    executionContextId: 25609633,
+    hash: '5109c0bf37b91978665b1dcc8d632af5a5e1181d53c578aeaf9f4d327f9ec09c',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: 'worker.js.map',
+    hasSourceURL: true,
+    isModule: true,
+    length: 114239,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'worker.js'
+  }
+}
+---
+
+--- 2025-10-02T11:23:14.558Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '4',
+    url: 'cloudflare-internal:d1-api',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 394,
+    endColumn: 0,
+    executionContextId: 25609633,
+    hash: '82da6acf1421d257117bf27991473bcf96209897928f2334275954c01bdc1222',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 15280,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'cloudflare-internal:d1-api'
+  }
+}
+---
+
+--- 2025-10-02T11:23:14.567Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  id: 100000002,
+  result: { debuggerId: '376214438508707018.6392818812979360082' }
+}
+---
+
+--- 2025-10-02T11:23:14.568Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000003, method: 'Network.enable', result: {} }
+---
+
+--- 2025-10-02T11:23:14.570Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.executionContextCreated',
+  params: {
+    context: {
+      id: 25609633,
+      origin: '',
+      name: 'Worker',
+      uniqueId: '5378127050463267661.4632290052099515657'
+    }
+  }
+}
+---
+
+--- 2025-10-02T11:23:14.571Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000001, result: {} }
+---
+
+--- 2025-10-02T11:23:24.480Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000004}
+---
+
+--- 2025-10-02T11:23:24.481Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000004, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:23:34.483Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000005}
+---
+
+--- 2025-10-02T11:23:34.486Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000005, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:23:44.484Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000006}
+---
+
+--- 2025-10-02T11:23:44.485Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000006, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:23:54.484Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000007}
+---
+
+--- 2025-10-02T11:23:54.485Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000007, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:24:04.483Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000008}
+---
+
+--- 2025-10-02T11:24:04.484Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000008, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:24:14.483Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000009}
+---
+
+--- 2025-10-02T11:24:14.484Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000009, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:24:24.483Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000010}
+---
+
+--- 2025-10-02T11:24:24.484Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000010, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:24:34.482Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000011}
+---
+
+--- 2025-10-02T11:24:34.485Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000011, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:24:44.483Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000012}
+---
+
+--- 2025-10-02T11:24:44.484Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000012, result: { id: '2630cb35c646a42c' } }
+---
+
+--- 2025-10-02T11:24:47.926Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-10-02T11:24:47.926Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-10-02T11:24:47.927Z log
+⎔ Reloading local server...
+---
+
+--- 2025-10-02T11:24:47.949Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-10-02T11:24:47.950Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.discardConsoleEntries","id":100000013}
+---
+
+--- 2025-10-02T11:24:47.951Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000013, result: {} }
+---
+
+--- 2025-10-02T11:24:47.973Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET CLOSED 1006 WebSocket disconnected without sending Close frame.
+---
+
+--- 2025-10-02T11:24:48.268Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadComplete","proxyData":{"userWorkerUrl":{"protocol":"http:","hostname":"127.0.0.1","port":"38039"},"userWorkerInspectorUrl":{"protocol":"ws:","hostname":"127.0.0.1","port":"45323","pathname":"/core:user:bhumi-consultancy-worker"},"userWorkerInnerUrlOverrides":{"protocol":"http:"},"headers":{"MF-Proxy-Shared-Secret":"0a7229c4-8684-461a-85ea-b1f80358f8b2"},"liveReload":false,"proxyLogsToController":false}}
+---
+
+--- 2025-10-02T11:24:48.269Z debug
+[InspectorProxyWorker] reconnectRuntimeWebSocket
+---
+
+--- 2025-10-02T11:24:48.269Z debug
+[InspectorProxyWorker] NEW RUNTIME WEBSOCKET http://127.0.0.1:45323/core:user:bhumi-consultancy-worker
+---
+
+--- 2025-10-02T11:24:48.270Z debug
+[InspectorProxyWorker] SEND TO DEVTOOLS {"method":"Runtime.executionContextsCleared"}
+---
+
+--- 2025-10-02T11:24:48.274Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET OPENED
+---
+
+--- 2025-10-02T11:24:48.275Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.enable","id":100000014}
+---
+
+--- 2025-10-02T11:24:48.276Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Debugger.enable","id":100000015}
+---
+
+--- 2025-10-02T11:24:48.276Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Network.enable","id":100000016}
+---
+
+--- 2025-10-02T11:24:48.277Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.executionContextCreated',
+  params: {
+    context: {
+      id: 297797857,
+      origin: '',
+      name: 'Worker',
+      uniqueId: '-3816880271397203799.-6520738117487760519'
+    }
+  }
+}
+---
+
+--- 2025-10-02T11:24:48.278Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000014, result: {} }
+---
+
+--- 2025-10-02T11:24:48.281Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '3',
+    url: 'file:///home/runner/workspace/cloudflare-worker/.wrangler/tmp/dev-Y9EGGK/worker.js',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 2988,
+    endColumn: 96,
+    executionContextId: 297797857,
+    hash: '7acba24bbf381786fdbd4e564cf6343b63aba57d11100cb9188da71e77e9f88d',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: 'worker.js.map',
+    hasSourceURL: true,
+    isModule: true,
+    length: 114313,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'worker.js'
+  }
+}
+---
+
+--- 2025-10-02T11:24:48.282Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '4',
+    url: 'cloudflare-internal:d1-api',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 394,
+    endColumn: 0,
+    executionContextId: 297797857,
+    hash: '82da6acf1421d257117bf27991473bcf96209897928f2334275954c01bdc1222',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 15280,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'cloudflare-internal:d1-api'
+  }
+}
+---
+
+--- 2025-10-02T11:24:48.283Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  id: 100000015,
+  result: { debuggerId: '6606350023003003766.-7937847830976146942' }
+}
+---
+
+--- 2025-10-02T11:24:48.284Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000016, method: 'Network.enable', result: {} }
+---

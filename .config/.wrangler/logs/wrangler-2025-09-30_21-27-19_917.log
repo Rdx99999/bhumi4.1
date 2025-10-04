@@ -1,0 +1,56 @@
+
+--- 2025-09-30T21:27:21.493Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-09-30_21-27-19_917.log"
+---
+
+--- 2025-09-30T21:27:21.493Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759267641493,"properties":{"amplitude_session_id":1759267641425,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"argsUsed":["command","local"],"argsCombination":"command, local","command":"wrangler d1 execute","args":{"local":true,"command":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"}}}
+---
+
+--- 2025-09-30T21:27:21.513Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-09-30T21:27:21.513Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-09-30T21:27:21.700Z log
+
+ ⛅️ wrangler 4.40.3
+───────────────────
+---
+
+--- 2025-09-30T21:27:21.796Z log
+🌀 Executing on local database bhumi_consultancy_db (your-d1-database-id) from .wrangler/state/v3/d1:
+---
+
+--- 2025-09-30T21:27:21.796Z log
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+---
+
+--- 2025-09-30T21:27:24.049Z log
+🚣 1 command executed successfully.
+---
+
+--- 2025-09-30T21:27:24.793Z log
+┌──────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ name         │ sql                                                                                                                │
+├──────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ participants │ CREATE TABLE participants (                                                                                        │
+│              │   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│              │   participant_id TEXT NOT NULL UNIQUE,                                                                             │
+│              │   full_name TEXT NOT NULL,                                                                                         │
+│              │   email TEXT NOT NULL,                                                                                             │
+│              │   phone TEXT,                                                                                                      │
+│              │   training_program_id INTEGER NOT NULL,                                                                            │
+│              │   enrollment_date TIMESTAMP NOT NULL,                                                                              │
+│              │   status TEXT NOT NULL DEFAULT 'active', username TEXT, password TEXT, participant_type TEXT DEFAULT 'registered', │
+│              │   FOREIGN KEY (training_program_id) REFERENCES training_programs(id)                                               │
+│              │ )                                                                                                                  │
+└──────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+---
+
+--- 2025-09-30T21:27:24.796Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command completed","timestamp":1759267644796,"properties":{"amplitude_session_id":1759267641425,"amplitude_event_id":1,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"argsUsed":["command","local"],"argsCombination":"command, local","command":"wrangler d1 execute","args":{"local":true,"command":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"},"durationMs":3494,"durationSeconds":3.494,"durationMinutes":0.05823333333333334}}
+---

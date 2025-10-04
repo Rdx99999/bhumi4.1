@@ -1,0 +1,660 @@
+
+--- 2025-10-02T22:58:50.449Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-10-02_22-58-49_740.log"
+---
+
+--- 2025-10-02T22:58:50.449Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759445930449,"properties":{"amplitude_session_id":1759445930446,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["l","local","port"],"argsCombination":"l, local, port","command":"wrangler dev","args":{"port":8000,"local":true,"l":true,"xRemoteBindings":true,"latest":true,"noBundle":false,"remote":false,"r":false,"testScheduled":false,"xVectorizeBindToProd":false,"xImagesLocalMode":false,"script":"<REDACTED>"}}}
+---
+
+--- 2025-10-02T22:58:50.522Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T22:58:50.522Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T22:58:50.562Z log
+
+ ⛅️ wrangler 4.40.3 (update available 4.41.0)
+─────────────────────────────────────────────
+---
+
+--- 2025-10-02T22:58:50.733Z log
+Using vars defined in .dev.vars
+---
+
+--- 2025-10-02T22:58:50.735Z log
+Your Worker has access to the following bindings:
+---
+
+--- 2025-10-02T22:58:50.735Z log
+Binding                           Resource                Mode
+---
+
+--- 2025-10-02T22:58:50.735Z log
+env.DB                            D1 Database             local
+  bhumi_consultancy_db
+---
+
+--- 2025-10-02T22:58:50.735Z log
+env.API_CODE                      Environment Variable    local
+  "(hidden)"
+---
+
+--- 2025-10-02T22:58:50.735Z log
+env.CLOUDFLARE_WORKER_API_CODE    Environment Variable    local
+  "(hidden)"
+---
+
+--- 2025-10-02T22:58:50.736Z log
+env.ENVIRONMENT                   Environment Variable    local
+  "(hidden)"
+---
+
+--- 2025-10-02T22:58:50.736Z log
+
+---
+
+--- 2025-10-02T22:58:51.533Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-10-02T22:58:51.534Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-10-02T22:58:51.538Z log
+⎔ Starting local server...
+---
+
+--- 2025-10-02T22:58:51.840Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-10-02T22:58:53.426Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadComplete","proxyData":{"userWorkerUrl":{"protocol":"http:","hostname":"127.0.0.1","port":"33221"},"userWorkerInspectorUrl":{"protocol":"ws:","hostname":"127.0.0.1","port":"33073","pathname":"/core:user:bhumi-consultancy-worker"},"userWorkerInnerUrlOverrides":{"protocol":"http:"},"headers":{"MF-Proxy-Shared-Secret":"b6cc075f-8ab1-45c7-a6f9-6b9e149fcd5c"},"liveReload":false,"proxyLogsToController":false}}
+---
+
+--- 2025-10-02T22:58:53.427Z debug
+[InspectorProxyWorker] reconnectRuntimeWebSocket
+---
+
+--- 2025-10-02T22:58:53.429Z debug
+[InspectorProxyWorker] NEW RUNTIME WEBSOCKET http://127.0.0.1:33073/core:user:bhumi-consultancy-worker
+---
+
+--- 2025-10-02T22:58:53.430Z debug
+[InspectorProxyWorker] SEND TO DEVTOOLS {"method":"Runtime.executionContextsCleared"}
+---
+
+--- 2025-10-02T22:58:53.435Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000001, result: {} }
+---
+
+--- 2025-10-02T22:58:53.520Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.executionContextCreated',
+  params: {
+    context: {
+      id: 473016161,
+      origin: '',
+      name: 'Worker',
+      uniqueId: '4218629747535095889.7448435238910648778'
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:58:53.524Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '3',
+    url: 'file:///home/runner/workspace/cloudflare-worker/.wrangler/tmp/dev-nKjaAE/worker.js',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 3483,
+    endColumn: 96,
+    executionContextId: 473016161,
+    hash: '3de0e1cd6a070a55806eb2d21e71c445574f7dc2a7cf9c52b94ec79f33b5c502',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: 'worker.js.map',
+    hasSourceURL: true,
+    isModule: true,
+    length: 136135,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'worker.js'
+  }
+}
+---
+
+--- 2025-10-02T22:58:53.527Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '4',
+    url: 'cloudflare-internal:d1-api',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 394,
+    endColumn: 0,
+    executionContextId: 473016161,
+    hash: '82da6acf1421d257117bf27991473bcf96209897928f2334275954c01bdc1222',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 15280,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'cloudflare-internal:d1-api'
+  }
+}
+---
+
+--- 2025-10-02T22:58:53.529Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET OPENED
+---
+
+--- 2025-10-02T22:58:53.530Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.enable","id":100000001}
+---
+
+--- 2025-10-02T22:58:53.531Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Debugger.enable","id":100000002}
+---
+
+--- 2025-10-02T22:58:53.533Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Network.enable","id":100000003}
+---
+
+--- 2025-10-02T22:58:53.534Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  id: 100000002,
+  result: { debuggerId: '-6482077999278033511.-6569065826918217868' }
+}
+---
+
+--- 2025-10-02T22:58:53.540Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000003, method: 'Network.enable', result: {} }
+---
+
+--- 2025-10-02T22:59:03.433Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000004}
+---
+
+--- 2025-10-02T22:59:03.437Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000004, result: { id: '3ce5f19cff1c27d9' } }
+---
+
+--- 2025-10-02T22:59:04.308Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '0',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 64607.187,
+    wallTime: 1759445944.306,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-10-02T22:59:04.349Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.responseReceived',
+  params: {
+    requestId: '0',
+    timestamp: 64607.228,
+    type: 'XHR',
+    response: {
+      status: 200,
+      statusText: 'OK',
+      headers: [Object],
+      mimeType: 'application/json',
+      connectionReused: false,
+      connectionId: 0,
+      remotePort: 0,
+      fromDiskCache: false,
+      fromServiceWorker: false,
+      encodedDataLength: 0,
+      protocol: 'http/1.1',
+      securityState: 'unknown'
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:59:04.351Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 64607.228,
+    dataLength: 1247,
+    encodedDataLength: 1247
+  }
+}
+---
+
+--- 2025-10-02T22:59:04.352Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.loadingFinished',
+  params: {
+    requestId: '0',
+    timestamp: 64607.229,
+    encodedDataLength: 1247,
+    cfResponse: {
+      body: 'W3sic3VjY2VzcyI6dHJ1ZSwicmVzdWx0cyI6eyJjb2x1bW5zIjpbImlkIiwidGl0bGUiLCJkZXNjcmlwdGlvbiIsImljb24iLCJmZWF0dXJlcyJdLCJyb3dzIjpbWzEsIkNvbnN1bHRhbmN5IFNlcnZpY2VzIiwiT3VyIGV4cGVydCBjb25zdWx0YW50cyBwcm92aWRlIHN0cmF0ZWdpYyBndWlkYW5jZSB0byBvcHRpbWl6ZSB5b3VyIGJ1c2luZXNzIG9wZXJhdGlvbnMsIGltcHJvdmUgZWZmaWNpZW5jeSwgYW5kIGRyaXZlIGdyb3d0aC4iLCJidWlsZGluZyIsIltcIkJ1c2luZXNzIHN0cmF0ZWd5IGRldmVsb3BtZW50XCIsXCJPcGVyYXRpb25hbCBlZmZpY2llbmN5IGFuYWx5c2lzXCIsXCJHcm93dGggcGxhbm5pbmcgYW5kIGltcGxlbWVudGF0aW9uXCJdIl0sWzIsIkF1ZGl0IFByZXBhcmF0aW9uIiwiQ29tcHJlaGVuc2l2ZSBhdWRpdCBwcmVwYXJhdGlvbiBzZXJ2aWNlcyB0byBlbnN1cmUgeW91ciBidXNpbmVzcyBpcyBmdWxseSBjb21wbGlhbnQgYW5kIGF1ZGl0LXJlYWR5LiIsImZpbGUtaW52b2ljZSIsIltcIkZpbmFuY2lhbCBzdGF0ZW1lbnQgcHJlcGFyYXRpb25cIiwgXCJDb21wbGlhbmNlIGRvY3VtZW50YXRpb25cIiwgXCJSaXNrIGFzc2Vzc21lbnQgYW5kIG1pdGlnYXRpb25cIl0iXSxbMywiQnVzaW5lc3MgQW5hbHlzaXMiLCJDb21wcmVoZW5zaXZlIGJ1c2luZXNzIGFuYWx5c2lzIHRvIGlkZW50aWZ5IHN0cmVuZ3Rocywgd2Vha25lc3Nlcywgb3Bwb3J0dW5pdGllcywgYW5kIHRocmVhdHMuIiwiY2hhcnQtYmFyIiwiW1wiTWFya2V0IGFuYWx5c2lzXCIsIFwiQ29tcGV0aXRpdmUgcG9zaXRpb25pbmdcIiwgXCJHYXAgaWRlbnRpZmljYXRpb25cIiwgXCJTdHJhdGVnaWMgcmVjb21tZW5kYXRpb25zXCJdIl0sWzQsIkNvbXBsaWFuY2UgTWFuYWdlbWVudCIsIkVuc3VyZSB5b3VyIGJ1c2luZXNzIG1lZXRzIGFsbCByZWd1bGF0b3J5IGFuZCBpbmR1c3RyeSBjb21wbGlhbmNlIHJlcXVpcmVtZW50cy4iLCJzaGllbGQtY2hlY2siLCJbXCJSZWd1bGF0b3J5IGFzc2Vzc21lbnRcIiwgXCJDb21wbGlhbmNlIGdhcCBhbmFseXNpc1wiLCBcIkltcGxlbWVudGF0aW9uIHN1cHBvcnRcIiwgXCJPbmdvaW5nIG1vbml0b3JpbmdcIl0iXV19LCJtZXRhIjp7InNlcnZlZF9ieSI6Im1pbmlmbGFyZS5kYiIsImR1cmF0aW9uIjowLCJjaGFuZ2VzIjowLCJsYXN0X3Jvd19pZCI6MCwiY2hhbmdlZF9kYiI6ZmFsc2UsInNpemVfYWZ0ZXIiOjIwODg5Niwicm93c19yZWFkIjo0LCJyb3dzX3dyaXR0ZW4iOjB9fV0=',
+      base64Encoded: true
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:59:04.354Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '1',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 64607.23,
+    wallTime: 1759445944.35,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-10-02T22:59:04.359Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.responseReceived',
+  params: {
+    requestId: '1',
+    timestamp: 64607.238,
+    type: 'XHR',
+    response: {
+      status: 200,
+      statusText: 'OK',
+      headers: [Object],
+      mimeType: 'application/json',
+      connectionReused: false,
+      connectionId: 0,
+      remotePort: 0,
+      fromDiskCache: false,
+      fromServiceWorker: false,
+      encodedDataLength: 0,
+      protocol: 'http/1.1',
+      securityState: 'unknown'
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:59:04.360Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '1',
+    timestamp: 64607.238,
+    dataLength: 1487,
+    encodedDataLength: 1487
+  }
+}
+---
+
+--- 2025-10-02T22:59:04.362Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.loadingFinished',
+  params: {
+    requestId: '1',
+    timestamp: 64607.238,
+    encodedDataLength: 1487,
+    cfResponse: {
+      body: 'W3sic3VjY2VzcyI6dHJ1ZSwicmVzdWx0cyI6eyJjb2x1bW5zIjpbImlkIiwidGl0bGUiLCJzbHVnIiwiZGVzY3JpcHRpb24iLCJjYXRlZ29yeSIsImR1cmF0aW9uIiwicHJpY2UiLCJvbmxpbmVfcHJpY2UiLCJvZmZsaW5lX3ByaWNlIiwiZGVsaXZlcnlfbW9kZSIsImltYWdlX3BhdGgiXSwicm93cyI6W1sxLCJTdHJhdGVnaWMgQnVzaW5lc3MgUGxhbm5pbmciLCJzdHJhdGVnaWMtYnVzaW5lc3MtcGxhbm5pbmciLCJMZWFybiBob3cgdG8gZGV2ZWxvcCBhbmQgaW1wbGVtZW50IGVmZmVjdGl2ZSBidXNpbmVzcyBzdHJhdGVnaWVzLiIsIkJ1c2luZXNzIiwiNCB3ZWVrcyIsMTI1MDAsMzAwMDAwMDAwLDEyNTAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzEuanBnIl0sWzIsIkZpbmFuY2lhbCBNYW5hZ2VtZW50IiwiZmluYW5jaWFsLW1hbmFnZW1lbnQiLCJNYXN0ZXIgZmluYW5jaWFsIHBsYW5uaW5nLCBhbmFseXNpcywgYW5kIHJlcG9ydGluZyBmb3IgYnVzaW5lc3MuIiwiRmluYW5jZSIsIjYgd2Vla3MiLDEyMDAwLDEyMDAwLDE1MDAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzIuanBnIl0sWzMsIkV4ZWN1dGl2ZSBMZWFkZXJzaGlwIiwiZXhlY3V0aXZlLWxlYWRlcnNoaXAiLCJEZXZlbG9wIGVzc2VudGlhbCBsZWFkZXJzaGlwIHNraWxscyBmb3IgZXhlY3V0aXZlIHBvc2l0aW9ucy4iLCJMZWFkZXJzaGlwIiwiOCB3ZWVrcyIsMTYwMDAsMTYwMDAsMjAwMDAsImJvdGgiLCIvaW1hZ2VzL3RyYWluaW5nMy5qcGciXSxbNCwiRGlnaXRhbCBNYXJrZXRpbmcgRnVuZGFtZW50YWxzIiwiZGlnaXRhbC1tYXJrZXRpbmctZnVuZGFtZW50YWxzIiwiTGVhcm4gZXNzZW50aWFsIGRpZ2l0YWwgbWFya2V0aW5nIHN0cmF0ZWdpZXMgYW5kIHRvb2xzLiIsIk1hcmtldGluZyIsIjMgd2Vla3MiLDc1MDAsNzUwMCw5NTAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzQuanBnIl0sWzUsIkRhdGEgQW5hbHl0aWNzIGZvciBCdXNpbmVzcyIsImRhdGEtYW5hbHl0aWNzLWZvci1idXNpbmVzcyIsIk1hc3RlciBkYXRhIGFuYWx5c2lzIHRlY2huaXF1ZXMgdG8gZHJpdmUgYnVzaW5lc3MgZGVjaXNpb25zLiIsIlRlY2hub2xvZ3kiLCI1IHdlZWtzIiwxMTAwMCwxMTAwMCwxNDAwMCwiYm90aCIsIi9pbWFnZXMvdHJhaW5pbmc1LmpwZyJdLFs2LCJSaXNrIE1hbmFnZW1lbnQgRXNzZW50aWFscyIsInJpc2stbWFuYWdlbWVudC1lc3NlbnRpYWxzIiwiSWRlbnRpZnksIGFzc2VzcywgYW5kIG1pdGlnYXRlIGJ1c2luZXNzIHJpc2tzIGVmZmVjdGl2ZWx5LiIsIkJ1c2luZXNzIiwiNCB3ZWVrcyIsMTAwMDAsMTAwMDAsMTMwMDAsImJvdGgiLCIvaW1hZ2VzL3RyYWluaW5nNi5qcGciXV19LCJtZXRhIjp7InNlcnZlZF9ieSI6Im1pbmlmbGFyZS5kYiIsImR1cmF0aW9uIjowLCJjaGFuZ2VzIjowLCJsYXN0X3Jvd19pZCI6MCwiY2hhbmdlZF9kYiI6ZmFsc2UsInNpemVfYWZ0ZXIiOjIwODg5Niwicm93c19yZWFkIjo2LCJyb3dzX3dyaXR0ZW4iOjB9fV0=',
+      base64Encoded: true
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:59:13.432Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000005}
+---
+
+--- 2025-10-02T22:59:13.433Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000005, result: { id: '3ce5f19cff1c27d9' } }
+---
+
+--- 2025-10-02T22:59:23.432Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000006}
+---
+
+--- 2025-10-02T22:59:23.433Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000006, result: { id: '3ce5f19cff1c27d9' } }
+---
+
+--- 2025-10-02T22:59:33.432Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000007}
+---
+
+--- 2025-10-02T22:59:33.433Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000007, result: { id: '3ce5f19cff1c27d9' } }
+---
+
+--- 2025-10-02T22:59:43.433Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000008}
+---
+
+--- 2025-10-02T22:59:43.434Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000008, result: { id: '3ce5f19cff1c27d9' } }
+---
+
+--- 2025-10-02T22:59:50.370Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-10-02T22:59:50.370Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-10-02T22:59:50.370Z log
+⎔ Reloading local server...
+---
+
+--- 2025-10-02T22:59:50.422Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000009, result: {} }
+---
+
+--- 2025-10-02T22:59:50.423Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-10-02T22:59:50.424Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.discardConsoleEntries","id":100000009}
+---
+
+--- 2025-10-02T22:59:50.440Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET CLOSED 1006 WebSocket disconnected without sending Close frame.
+---
+
+--- 2025-10-02T22:59:50.649Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadComplete","proxyData":{"userWorkerUrl":{"protocol":"http:","hostname":"127.0.0.1","port":"34455"},"userWorkerInspectorUrl":{"protocol":"ws:","hostname":"127.0.0.1","port":"33073","pathname":"/core:user:bhumi-consultancy-worker"},"userWorkerInnerUrlOverrides":{"protocol":"http:"},"headers":{"MF-Proxy-Shared-Secret":"b6cc075f-8ab1-45c7-a6f9-6b9e149fcd5c"},"liveReload":false,"proxyLogsToController":false}}
+---
+
+--- 2025-10-02T22:59:50.650Z debug
+[InspectorProxyWorker] reconnectRuntimeWebSocket
+---
+
+--- 2025-10-02T22:59:50.651Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.executionContextCreated',
+  params: {
+    context: {
+      id: 182219969,
+      origin: '',
+      name: 'Worker',
+      uniqueId: '-4679732781147778076.924808925300100528'
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:59:50.652Z debug
+[InspectorProxyWorker] NEW RUNTIME WEBSOCKET http://127.0.0.1:33073/core:user:bhumi-consultancy-worker
+---
+
+--- 2025-10-02T22:59:50.653Z debug
+[InspectorProxyWorker] SEND TO DEVTOOLS {"method":"Runtime.executionContextsCleared"}
+---
+
+--- 2025-10-02T22:59:50.655Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET OPENED
+---
+
+--- 2025-10-02T22:59:50.656Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '3',
+    url: 'file:///home/runner/workspace/cloudflare-worker/.wrangler/tmp/dev-nKjaAE/worker.js',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 3484,
+    endColumn: 96,
+    executionContextId: 182219969,
+    hash: '1b55e2a36f15d3812b9dd14113187a8ca7050d447f3a7e5b8f6dfe9af742586e',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: 'worker.js.map',
+    hasSourceURL: true,
+    isModule: true,
+    length: 136131,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'worker.js'
+  }
+}
+---
+
+--- 2025-10-02T22:59:50.656Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '4',
+    url: 'cloudflare-internal:d1-api',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 394,
+    endColumn: 0,
+    executionContextId: 182219969,
+    hash: '82da6acf1421d257117bf27991473bcf96209897928f2334275954c01bdc1222',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 15280,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'cloudflare-internal:d1-api'
+  }
+}
+---
+
+--- 2025-10-02T22:59:50.657Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  id: 100000011,
+  result: { debuggerId: '2684771817322802926.6244387598335148156' }
+}
+---
+
+--- 2025-10-02T22:59:50.658Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000012, method: 'Network.enable', result: {} }
+---
+
+--- 2025-10-02T22:59:50.659Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.enable","id":100000010}
+---
+
+--- 2025-10-02T22:59:50.660Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Debugger.enable","id":100000011}
+---
+
+--- 2025-10-02T22:59:50.661Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Network.enable","id":100000012}
+---
+
+--- 2025-10-02T22:59:50.662Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000010, result: {} }
+---
+
+--- 2025-10-02T22:59:51.579Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '0',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 64654.458,
+    wallTime: 1759445991.577,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-10-02T22:59:51.602Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.responseReceived',
+  params: {
+    requestId: '0',
+    timestamp: 64654.479,
+    type: 'XHR',
+    response: {
+      status: 200,
+      statusText: 'OK',
+      headers: [Object],
+      mimeType: 'application/json',
+      connectionReused: false,
+      connectionId: 0,
+      remotePort: 0,
+      fromDiskCache: false,
+      fromServiceWorker: false,
+      encodedDataLength: 0,
+      protocol: 'http/1.1',
+      securityState: 'unknown'
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:59:51.603Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 64654.479,
+    dataLength: 1487,
+    encodedDataLength: 1487
+  }
+}
+---
+
+--- 2025-10-02T22:59:51.603Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.loadingFinished',
+  params: {
+    requestId: '0',
+    timestamp: 64654.479,
+    encodedDataLength: 1487,
+    cfResponse: {
+      body: 'W3sic3VjY2VzcyI6dHJ1ZSwicmVzdWx0cyI6eyJjb2x1bW5zIjpbImlkIiwidGl0bGUiLCJzbHVnIiwiZGVzY3JpcHRpb24iLCJjYXRlZ29yeSIsImR1cmF0aW9uIiwicHJpY2UiLCJvbmxpbmVfcHJpY2UiLCJvZmZsaW5lX3ByaWNlIiwiZGVsaXZlcnlfbW9kZSIsImltYWdlX3BhdGgiXSwicm93cyI6W1sxLCJTdHJhdGVnaWMgQnVzaW5lc3MgUGxhbm5pbmciLCJzdHJhdGVnaWMtYnVzaW5lc3MtcGxhbm5pbmciLCJMZWFybiBob3cgdG8gZGV2ZWxvcCBhbmQgaW1wbGVtZW50IGVmZmVjdGl2ZSBidXNpbmVzcyBzdHJhdGVnaWVzLiIsIkJ1c2luZXNzIiwiNCB3ZWVrcyIsMTI1MDAsMzAwMDAwMDAwLDEyNTAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzEuanBnIl0sWzIsIkZpbmFuY2lhbCBNYW5hZ2VtZW50IiwiZmluYW5jaWFsLW1hbmFnZW1lbnQiLCJNYXN0ZXIgZmluYW5jaWFsIHBsYW5uaW5nLCBhbmFseXNpcywgYW5kIHJlcG9ydGluZyBmb3IgYnVzaW5lc3MuIiwiRmluYW5jZSIsIjYgd2Vla3MiLDEyMDAwLDEyMDAwLDE1MDAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzIuanBnIl0sWzMsIkV4ZWN1dGl2ZSBMZWFkZXJzaGlwIiwiZXhlY3V0aXZlLWxlYWRlcnNoaXAiLCJEZXZlbG9wIGVzc2VudGlhbCBsZWFkZXJzaGlwIHNraWxscyBmb3IgZXhlY3V0aXZlIHBvc2l0aW9ucy4iLCJMZWFkZXJzaGlwIiwiOCB3ZWVrcyIsMTYwMDAsMTYwMDAsMjAwMDAsImJvdGgiLCIvaW1hZ2VzL3RyYWluaW5nMy5qcGciXSxbNCwiRGlnaXRhbCBNYXJrZXRpbmcgRnVuZGFtZW50YWxzIiwiZGlnaXRhbC1tYXJrZXRpbmctZnVuZGFtZW50YWxzIiwiTGVhcm4gZXNzZW50aWFsIGRpZ2l0YWwgbWFya2V0aW5nIHN0cmF0ZWdpZXMgYW5kIHRvb2xzLiIsIk1hcmtldGluZyIsIjMgd2Vla3MiLDc1MDAsNzUwMCw5NTAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzQuanBnIl0sWzUsIkRhdGEgQW5hbHl0aWNzIGZvciBCdXNpbmVzcyIsImRhdGEtYW5hbHl0aWNzLWZvci1idXNpbmVzcyIsIk1hc3RlciBkYXRhIGFuYWx5c2lzIHRlY2huaXF1ZXMgdG8gZHJpdmUgYnVzaW5lc3MgZGVjaXNpb25zLiIsIlRlY2hub2xvZ3kiLCI1IHdlZWtzIiwxMTAwMCwxMTAwMCwxNDAwMCwiYm90aCIsIi9pbWFnZXMvdHJhaW5pbmc1LmpwZyJdLFs2LCJSaXNrIE1hbmFnZW1lbnQgRXNzZW50aWFscyIsInJpc2stbWFuYWdlbWVudC1lc3NlbnRpYWxzIiwiSWRlbnRpZnksIGFzc2VzcywgYW5kIG1pdGlnYXRlIGJ1c2luZXNzIHJpc2tzIGVmZmVjdGl2ZWx5LiIsIkJ1c2luZXNzIiwiNCB3ZWVrcyIsMTAwMDAsMTAwMDAsMTMwMDAsImJvdGgiLCIvaW1hZ2VzL3RyYWluaW5nNi5qcGciXV19LCJtZXRhIjp7InNlcnZlZF9ieSI6Im1pbmlmbGFyZS5kYiIsImR1cmF0aW9uIjowLCJjaGFuZ2VzIjowLCJsYXN0X3Jvd19pZCI6MCwiY2hhbmdlZF9kYiI6ZmFsc2UsInNpemVfYWZ0ZXIiOjIwODg5Niwicm93c19yZWFkIjo2LCJyb3dzX3dyaXR0ZW4iOjB9fV0=',
+      base64Encoded: true
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:59:51.687Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '1',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 64654.567,
+    wallTime: 1759445991.686,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-10-02T22:59:51.698Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.responseReceived',
+  params: {
+    requestId: '1',
+    timestamp: 64654.578,
+    type: 'XHR',
+    response: {
+      status: 200,
+      statusText: 'OK',
+      headers: [Object],
+      mimeType: 'application/json',
+      connectionReused: false,
+      connectionId: 0,
+      remotePort: 0,
+      fromDiskCache: false,
+      fromServiceWorker: false,
+      encodedDataLength: 0,
+      protocol: 'http/1.1',
+      securityState: 'unknown'
+    }
+  }
+}
+---
+
+--- 2025-10-02T22:59:51.699Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '1',
+    timestamp: 64654.578,
+    dataLength: 1487,
+    encodedDataLength: 1487
+  }
+}
+---
+
+--- 2025-10-02T22:59:51.699Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.loadingFinished',
+  params: {
+    requestId: '1',
+    timestamp: 64654.578,
+    encodedDataLength: 1487,
+    cfResponse: {
+      body: 'W3sic3VjY2VzcyI6dHJ1ZSwicmVzdWx0cyI6eyJjb2x1bW5zIjpbImlkIiwidGl0bGUiLCJzbHVnIiwiZGVzY3JpcHRpb24iLCJjYXRlZ29yeSIsImR1cmF0aW9uIiwicHJpY2UiLCJvbmxpbmVfcHJpY2UiLCJvZmZsaW5lX3ByaWNlIiwiZGVsaXZlcnlfbW9kZSIsImltYWdlX3BhdGgiXSwicm93cyI6W1sxLCJTdHJhdGVnaWMgQnVzaW5lc3MgUGxhbm5pbmciLCJzdHJhdGVnaWMtYnVzaW5lc3MtcGxhbm5pbmciLCJMZWFybiBob3cgdG8gZGV2ZWxvcCBhbmQgaW1wbGVtZW50IGVmZmVjdGl2ZSBidXNpbmVzcyBzdHJhdGVnaWVzLiIsIkJ1c2luZXNzIiwiNCB3ZWVrcyIsMTI1MDAsMzAwMDAwMDAwLDEyNTAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzEuanBnIl0sWzIsIkZpbmFuY2lhbCBNYW5hZ2VtZW50IiwiZmluYW5jaWFsLW1hbmFnZW1lbnQiLCJNYXN0ZXIgZmluYW5jaWFsIHBsYW5uaW5nLCBhbmFseXNpcywgYW5kIHJlcG9ydGluZyBmb3IgYnVzaW5lc3MuIiwiRmluYW5jZSIsIjYgd2Vla3MiLDEyMDAwLDEyMDAwLDE1MDAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzIuanBnIl0sWzMsIkV4ZWN1dGl2ZSBMZWFkZXJzaGlwIiwiZXhlY3V0aXZlLWxlYWRlcnNoaXAiLCJEZXZlbG9wIGVzc2VudGlhbCBsZWFkZXJzaGlwIHNraWxscyBmb3IgZXhlY3V0aXZlIHBvc2l0aW9ucy4iLCJMZWFkZXJzaGlwIiwiOCB3ZWVrcyIsMTYwMDAsMTYwMDAsMjAwMDAsImJvdGgiLCIvaW1hZ2VzL3RyYWluaW5nMy5qcGciXSxbNCwiRGlnaXRhbCBNYXJrZXRpbmcgRnVuZGFtZW50YWxzIiwiZGlnaXRhbC1tYXJrZXRpbmctZnVuZGFtZW50YWxzIiwiTGVhcm4gZXNzZW50aWFsIGRpZ2l0YWwgbWFya2V0aW5nIHN0cmF0ZWdpZXMgYW5kIHRvb2xzLiIsIk1hcmtldGluZyIsIjMgd2Vla3MiLDc1MDAsNzUwMCw5NTAwLCJib3RoIiwiL2ltYWdlcy90cmFpbmluZzQuanBnIl0sWzUsIkRhdGEgQW5hbHl0aWNzIGZvciBCdXNpbmVzcyIsImRhdGEtYW5hbHl0aWNzLWZvci1idXNpbmVzcyIsIk1hc3RlciBkYXRhIGFuYWx5c2lzIHRlY2huaXF1ZXMgdG8gZHJpdmUgYnVzaW5lc3MgZGVjaXNpb25zLiIsIlRlY2hub2xvZ3kiLCI1IHdlZWtzIiwxMTAwMCwxMTAwMCwxNDAwMCwiYm90aCIsIi9pbWFnZXMvdHJhaW5pbmc1LmpwZyJdLFs2LCJSaXNrIE1hbmFnZW1lbnQgRXNzZW50aWFscyIsInJpc2stbWFuYWdlbWVudC1lc3NlbnRpYWxzIiwiSWRlbnRpZnksIGFzc2VzcywgYW5kIG1pdGlnYXRlIGJ1c2luZXNzIHJpc2tzIGVmZmVjdGl2ZWx5LiIsIkJ1c2luZXNzIiwiNCB3ZWVrcyIsMTAwMDAsMTAwMDAsMTMwMDAsImJvdGgiLCIvaW1hZ2VzL3RyYWluaW5nNi5qcGciXV19LCJtZXRhIjp7InNlcnZlZF9ieSI6Im1pbmlmbGFyZS5kYiIsImR1cmF0aW9uIjowLCJjaGFuZ2VzIjowLCJsYXN0X3Jvd19pZCI6MCwiY2hhbmdlZF9kYiI6ZmFsc2UsInNpemVfYWZ0ZXIiOjIwODg5Niwicm93c19yZWFkIjo2LCJyb3dzX3dyaXR0ZW4iOjB9fV0=',
+      base64Encoded: true
+    }
+  }
+}
+---

@@ -1,0 +1,62 @@
+
+--- 2025-10-03T14:37:13.460Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-10-03_14-37-13_172.log"
+---
+
+--- 2025-10-03T14:37:13.460Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759502233459,"properties":{"amplitude_session_id":1759502233457,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"packageManager":"npm","isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["file","local"],"argsCombination":"file, local","command":"wrangler d1 execute","args":{"local":true,"file":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"}}}
+---
+
+--- 2025-10-03T14:37:13.477Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-03T14:37:13.477Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-03T14:37:13.504Z log
+
+ ⛅️ wrangler 4.40.3 (update available 4.42.0)
+─────────────────────────────────────────────
+---
+
+--- 2025-10-03T14:37:13.534Z log
+🌀 Executing on local database bhumi_consultancy_db (f272169f-61c5-ab0e-ef21-0fc95e193d10) from .wrangler/state/v3/d1:
+---
+
+--- 2025-10-03T14:37:13.534Z log
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+---
+
+--- 2025-10-03T14:37:14.216Z log
+
+---
+
+--- 2025-10-03T14:37:14.326Z error
+✘ [ERROR] Cannot add a column with non-constant default: SQLITE_ERROR
+
+
+---
+
+--- 2025-10-03T14:37:14.327Z debug
+Error: Cannot add a column with non-constant default: SQLITE_ERROR
+    at D1DatabaseSessionAlwaysPrimary._sendOrThrow (cloudflare-internal:d1-api:128:24)
+    at async D1DatabaseSessionAlwaysPrimary.batch (cloudflare-internal:d1-api:82:23)
+---
+
+--- 2025-10-03T14:37:14.327Z log
+If you think this is a bug then please create an issue at https://github.com/cloudflare/workers-sdk/issues/new/choose
+---
+
+--- 2025-10-03T14:37:14.327Z log
+Note that there is a newer version of Wrangler available (4.42.0). Consider checking whether upgrading resolves this error.
+---
+
+--- 2025-10-03T14:37:36.616Z debug
+Sentry: Capturing exception Error: Cannot add a column with non-constant default: SQLITE_ERROR
+---
+
+--- 2025-10-03T14:37:36.622Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command errored","timestamp":1759502256622,"properties":{"amplitude_session_id":1759502233457,"amplitude_event_id":1,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"packageManager":"npm","isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["file","local"],"argsCombination":"file, local","command":"wrangler d1 execute","args":{"local":true,"file":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"},"durationMs":23197,"durationSeconds":23.197,"durationMinutes":0.38661666666666666,"errorType":"Error"}}
+---

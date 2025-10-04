@@ -1,0 +1,817 @@
+
+--- 2025-09-30T19:34:14.345Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-09-30_19-34-14_084.log"
+---
+
+--- 2025-09-30T19:34:14.345Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759260854345,"properties":{"amplitude_session_id":1759260854342,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"packageManager":"npm","isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["l","local","persistTo","port"],"argsCombination":"l, local, persistTo, port","command":"wrangler dev","args":{"port":8000,"local":true,"l":true,"persistTo":"<REDACTED>","xRemoteBindings":true,"latest":true,"noBundle":false,"remote":false,"r":false,"testScheduled":false,"xVectorizeBindToProd":false,"xImagesLocalMode":false,"script":"<REDACTED>"}}}
+---
+
+--- 2025-09-30T19:34:14.400Z log
+
+ ⛅️ wrangler 4.40.3
+───────────────────
+---
+
+--- 2025-09-30T19:34:14.437Z debug
+local dev variables file not found at "cloudflare-worker/.dev.vars". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-09-30T19:34:14.437Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-09-30T19:34:14.437Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-09-30T19:34:14.445Z log
+Your Worker has access to the following bindings:
+---
+
+--- 2025-09-30T19:34:14.445Z log
+Binding                            Resource         Mode
+---
+
+--- 2025-09-30T19:34:14.445Z log
+env.DB (bhumi_consultancy_db)      D1 Database      local
+---
+
+--- 2025-09-30T19:34:14.445Z log
+
+---
+
+--- 2025-09-30T19:34:14.675Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-09-30T19:34:14.675Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-09-30T19:34:14.684Z log
+⎔ Starting local server...
+---
+
+--- 2025-09-30T19:34:14.869Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-09-30T19:34:15.399Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadComplete","proxyData":{"userWorkerUrl":{"protocol":"http:","hostname":"127.0.0.1","port":"36551"},"userWorkerInspectorUrl":{"protocol":"ws:","hostname":"127.0.0.1","port":"44889","pathname":"/core:user:bhumi-consultancy-worker"},"userWorkerInnerUrlOverrides":{"protocol":"http:"},"headers":{"MF-Proxy-Shared-Secret":"4f020af2-b98b-41f5-b3e7-a7af1a437660"},"liveReload":false,"proxyLogsToController":false}}
+---
+
+--- 2025-09-30T19:34:15.401Z debug
+[InspectorProxyWorker] reconnectRuntimeWebSocket
+---
+
+--- 2025-09-30T19:34:15.402Z debug
+[InspectorProxyWorker] NEW RUNTIME WEBSOCKET http://127.0.0.1:44889/core:user:bhumi-consultancy-worker
+---
+
+--- 2025-09-30T19:34:15.403Z debug
+[InspectorProxyWorker] SEND TO DEVTOOLS {"method":"Runtime.executionContextsCleared"}
+---
+
+--- 2025-09-30T19:34:15.407Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000001, result: {} }
+---
+
+--- 2025-09-30T19:34:15.409Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.executionContextCreated',
+  params: {
+    context: {
+      id: 498112801,
+      origin: '',
+      name: 'Worker',
+      uniqueId: '-352599899828810861.1298412892256268966'
+    }
+  }
+}
+---
+
+--- 2025-09-30T19:34:15.411Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET OPENED
+---
+
+--- 2025-09-30T19:34:15.412Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '3',
+    url: 'file:///home/runner/workspace/.wrangler/tmp/dev-fmU5sX/worker.js',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 1318,
+    endColumn: 78,
+    executionContextId: 498112801,
+    hash: '22bf1294404147218e783b998d1906b8873feea5651747b7cc37513fdcce7607',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: 'worker.js.map',
+    hasSourceURL: true,
+    isModule: true,
+    length: 48026,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'worker.js'
+  }
+}
+---
+
+--- 2025-09-30T19:34:15.415Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.enable","id":100000001}
+---
+
+--- 2025-09-30T19:34:15.417Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '4',
+    url: 'cloudflare-internal:d1-api',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 394,
+    endColumn: 0,
+    executionContextId: 498112801,
+    hash: '82da6acf1421d257117bf27991473bcf96209897928f2334275954c01bdc1222',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 15280,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'cloudflare-internal:d1-api'
+  }
+}
+---
+
+--- 2025-09-30T19:34:15.418Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  id: 100000002,
+  result: { debuggerId: '7211490661003722075.-5398743234013354928' }
+}
+---
+
+--- 2025-09-30T19:34:15.419Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000003, method: 'Network.enable', result: {} }
+---
+
+--- 2025-09-30T19:34:15.421Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Debugger.enable","id":100000002}
+---
+
+--- 2025-09-30T19:34:15.423Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Network.enable","id":100000003}
+---
+
+--- 2025-09-30T19:34:25.402Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000004}
+---
+
+--- 2025-09-30T19:34:25.403Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000004, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:34:35.406Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000005}
+---
+
+--- 2025-09-30T19:34:35.408Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000005, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:34:45.406Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000006}
+---
+
+--- 2025-09-30T19:34:45.407Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000006, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:34:46.140Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '0',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3676.993,
+    wallTime: 1759260886.138,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:34:46.196Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.responseReceived',
+  params: {
+    requestId: '0',
+    timestamp: 3677.048,
+    type: 'XHR',
+    response: {
+      status: 200,
+      statusText: 'OK',
+      headers: [Object],
+      mimeType: 'application/json',
+      connectionReused: false,
+      connectionId: 0,
+      remotePort: 0,
+      fromDiskCache: false,
+      fromServiceWorker: false,
+      encodedDataLength: 0,
+      protocol: 'http/1.1',
+      securityState: 'unknown'
+    }
+  }
+}
+---
+
+--- 2025-09-30T19:34:46.198Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 3677.048,
+    dataLength: 65,
+    encodedDataLength: 65
+  }
+}
+---
+
+--- 2025-09-30T19:34:46.199Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.loadingFinished',
+  params: {
+    requestId: '0',
+    timestamp: 3677.048,
+    encodedDataLength: 65,
+    cfResponse: {
+      body: 'eyJzdWNjZXNzIjpmYWxzZSwiZXJyb3IiOiJubyBzdWNoIHRhYmxlOiBzZXJ2aWNlczogU1FMSVRFX0VSUk9SIn0=',
+      base64Encoded: true
+    }
+  }
+}
+---
+
+--- 2025-09-30T19:34:47.031Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '1',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3677.884,
+    wallTime: 1759260887.029,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:34:47.032Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.responseReceived',
+  params: {
+    requestId: '1',
+    timestamp: 3677.885,
+    type: 'XHR',
+    response: {
+      status: 200,
+      statusText: 'OK',
+      headers: [Object],
+      mimeType: 'application/json',
+      connectionReused: false,
+      connectionId: 0,
+      remotePort: 0,
+      fromDiskCache: false,
+      fromServiceWorker: false,
+      encodedDataLength: 0,
+      protocol: 'http/1.1',
+      securityState: 'unknown'
+    }
+  }
+}
+---
+
+--- 2025-09-30T19:34:47.033Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '1',
+    timestamp: 3677.885,
+    dataLength: 65,
+    encodedDataLength: 65
+  }
+}
+---
+
+--- 2025-09-30T19:34:47.034Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.loadingFinished',
+  params: {
+    requestId: '1',
+    timestamp: 3677.885,
+    encodedDataLength: 65,
+    cfResponse: {
+      body: 'eyJzdWNjZXNzIjpmYWxzZSwiZXJyb3IiOiJubyBzdWNoIHRhYmxlOiBzZXJ2aWNlczogU1FMSVRFX0VSUk9SIn0=',
+      base64Encoded: true
+    }
+  }
+}
+---
+
+--- 2025-09-30T19:34:55.406Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000007}
+---
+
+--- 2025-09-30T19:34:55.407Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000007, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:35:05.446Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000008}
+---
+
+--- 2025-09-30T19:35:05.447Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000008, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:35:15.407Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000009}
+---
+
+--- 2025-09-30T19:35:15.408Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000009, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:35:21.562Z error
+✘ [ERROR] e = workerd/util/sqlite.c++:515: failed: expected _ec == SQLITE_OK [14 == 0]; unable to open database file: SQLITE_CANTOPEN
+
+  stack:
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e8a090
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e89d21
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e195ab
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18ee7
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18d70
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2932b9c
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903bd2
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903592
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dff239
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dfeb3a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e17266
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e16113
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e44644
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e3ef80
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e4187a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@294130f
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e206a0
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2b86850
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2a03ec0;
+  sentryErrorContext = jsgInternalError; wdErrId =
+  vd53eb9gp8i00pj0t24ca5td
+
+
+---
+
+--- 2025-09-30T19:35:21.564Z error
+✘ [ERROR] e = workerd/util/sqlite.c++:515: failed: expected _ec == SQLITE_OK [14 == 0]; unable to open database file: SQLITE_CANTOPEN
+
+  stack:
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e8a090
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e89d21
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e195ab
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18ee7
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18d70
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2932b9c
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903bd2
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903592
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dff239
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dfeb3a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e17266
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e16113
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e44644
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e3ef80
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e4187a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@294130f
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e206a0
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2b86850
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2a03ec0;
+  sentryErrorContext = jsgInternalError; wdErrId =
+  7gtuip9kqa52omloj0b3v09i
+
+
+---
+
+--- 2025-09-30T19:35:21.566Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '2',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3712.361,
+    wallTime: 1759260921.507,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:35:21.572Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '3',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3712.381,
+    wallTime: 1759260921.527,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:35:23.256Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '4',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3714.11,
+    wallTime: 1759260923.255,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:35:23.258Z error
+✘ [ERROR] e = workerd/util/sqlite.c++:515: failed: expected _ec == SQLITE_OK [14 == 0]; unable to open database file: SQLITE_CANTOPEN
+
+  stack:
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e8a090
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e89d21
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e195ab
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18ee7
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18d70
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2932b9c
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903bd2
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903592
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dff239
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dfeb3a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e17266
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e16113
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e44644
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e3ef80
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e4187a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@294130f
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e206a0
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2b86850
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2a03ec0;
+  sentryErrorContext = jsgInternalError; wdErrId =
+  5kibjh96tkppeg4hkd5o0qna
+
+
+---
+
+--- 2025-09-30T19:35:23.261Z error
+✘ [ERROR] e = workerd/util/sqlite.c++:515: failed: expected _ec == SQLITE_OK [14 == 0]; unable to open database file: SQLITE_CANTOPEN
+
+  stack:
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e8a090
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e89d21
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e195ab
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18ee7
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18d70
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2932b9c
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903bd2
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903592
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dff239
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dfeb3a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e17266
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e16113
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e44644
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e3ef80
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e4187a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@294130f
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e206a0
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2b86850
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2a03ec0;
+  sentryErrorContext = jsgInternalError; wdErrId =
+  hfp9nobd6502cq6i38c14s7m
+
+
+---
+
+--- 2025-09-30T19:35:23.262Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '5',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3714.115,
+    wallTime: 1759260923.26,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:35:25.403Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000010}
+---
+
+--- 2025-09-30T19:35:25.404Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000010, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:35:35.407Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000011}
+---
+
+--- 2025-09-30T19:35:35.409Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000011, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:35:45.411Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000012}
+---
+
+--- 2025-09-30T19:35:45.446Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000012, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:35:55.405Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000013}
+---
+
+--- 2025-09-30T19:35:55.406Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000013, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:36:05.406Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000014}
+---
+
+--- 2025-09-30T19:36:05.407Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000014, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:36:15.406Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000015}
+---
+
+--- 2025-09-30T19:36:15.407Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000015, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:36:22.222Z error
+✘ [ERROR] e = workerd/util/sqlite.c++:515: failed: expected _ec == SQLITE_OK [14 == 0]; unable to open database file: SQLITE_CANTOPEN
+
+  stack:
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e8a090
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e89d21
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e195ab
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18ee7
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18d70
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2932b9c
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903bd2
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903592
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dff239
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dfeb3a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e17266
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e16113
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e44644
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e3ef80
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e4187a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@294130f
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e206a0
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2b86850
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2a03ec0;
+  sentryErrorContext = jsgInternalError; wdErrId =
+  rakoco6c2ejdhibu3of00cfo
+
+
+---
+
+--- 2025-09-30T19:36:22.226Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '6',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3773.075,
+    wallTime: 1759260982.22,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:36:25.405Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000016}
+---
+
+--- 2025-09-30T19:36:25.406Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000016, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:36:35.407Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000017}
+---
+
+--- 2025-09-30T19:36:35.407Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000017, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:36:38.616Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '7',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3789.47,
+    wallTime: 1759260998.615,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:36:38.619Z error
+✘ [ERROR] e = workerd/util/sqlite.c++:515: failed: expected _ec == SQLITE_OK [14 == 0]; unable to open database file: SQLITE_CANTOPEN
+
+  stack:
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e8a090
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e89d21
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e195ab
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18ee7
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18d70
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2932b9c
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903bd2
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903592
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dff239
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dfeb3a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e17266
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e16113
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e44644
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e3ef80
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e4187a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@294130f
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e206a0
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2b86850
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2a03ec0;
+  sentryErrorContext = jsgInternalError; wdErrId =
+  kabdvn9lcjm4r57281dh85nj
+
+
+---
+
+--- 2025-09-30T19:36:38.684Z error
+✘ [ERROR] e = workerd/util/sqlite.c++:515: failed: expected _ec == SQLITE_OK [14 == 0]; unable to open database file: SQLITE_CANTOPEN
+
+  stack:
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e8a090
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e89d21
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e195ab
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18ee7
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e18d70
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2932b9c
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903bd2
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2903592
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dff239
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1dfeb3a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e17266
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e16113
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e44644
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e3ef80
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2e4187a
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@294130f
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1e206a0
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2b86850
+  /home/runner/workspace/node_modules/@cloudflare/workerd-linux-64/bin/workerd@2a03ec0;
+  sentryErrorContext = jsgInternalError; wdErrId =
+  gjfd19aj0c0esuoi98o9p8t3
+
+
+---
+
+--- 2025-09-30T19:36:38.686Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '8',
+    loaderId: '',
+    request: {
+      url: 'http://d1/query?resultsFormat=ROWS_AND_COLUMNS',
+      method: 'POST',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 3789.537,
+    wallTime: 1759260998.682,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-09-30T19:36:45.403Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000018}
+---
+
+--- 2025-09-30T19:36:45.404Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000018, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:36:55.406Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000019}
+---
+
+--- 2025-09-30T19:36:55.407Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000019, result: { id: '42b3592f4d8f5cff' } }
+---
+
+--- 2025-09-30T19:37:05.407Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000020}
+---
+
+--- 2025-09-30T19:37:05.408Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000020, result: { id: '42b3592f4d8f5cff' } }
+---

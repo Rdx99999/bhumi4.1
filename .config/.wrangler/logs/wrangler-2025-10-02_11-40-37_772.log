@@ -1,0 +1,107 @@
+
+--- 2025-10-02T11:40:38.770Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-10-02_11-40-37_772.log"
+---
+
+--- 2025-10-02T11:40:38.769Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759405238769,"properties":{"amplitude_session_id":1759405238767,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["l","local","port"],"argsCombination":"l, local, port","command":"wrangler dev","args":{"port":8000,"local":true,"l":true,"xRemoteBindings":true,"latest":true,"noBundle":false,"remote":false,"r":false,"testScheduled":false,"xVectorizeBindToProd":false,"xImagesLocalMode":false,"script":"<REDACTED>"}}}
+---
+
+--- 2025-10-02T11:40:38.868Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T11:40:38.868Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T11:40:38.966Z log
+
+ ⛅️ wrangler 4.40.3
+───────────────────
+---
+
+--- 2025-10-02T11:40:39.174Z debug
+DevEnv teardown beginning...
+---
+
+--- 2025-10-02T11:40:39.174Z debug
+ConfigController teardown beginning...
+---
+
+--- 2025-10-02T11:40:39.182Z debug
+BundlerController teardown beginning...
+---
+
+--- 2025-10-02T11:40:39.182Z debug
+LocalRuntimeController teardown beginning...
+---
+
+--- 2025-10-02T11:40:39.182Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-10-02T11:40:39.183Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-10-02T11:40:39.183Z debug
+ProxyController teardown beginning...
+---
+
+--- 2025-10-02T11:40:39.183Z debug
+ConfigController teardown complete
+---
+
+--- 2025-10-02T11:40:39.183Z debug
+BundlerController teardown complete
+---
+
+--- 2025-10-02T11:40:39.183Z debug
+LocalRuntimeController teardown complete
+---
+
+--- 2025-10-02T11:40:39.183Z debug
+ProxyController teardown complete
+---
+
+--- 2025-10-02T11:40:39.184Z debug
+DevEnv teardown complete
+---
+
+--- 2025-10-02T11:40:39.185Z log
+
+---
+
+--- 2025-10-02T11:40:39.362Z error
+✘ [ERROR] Build failed with 1 error:
+
+  ✘ [ERROR] The symbol
+  "handleParticipantLogin" has already been declared
+  
+      worker.js:3501:15:
+        3501 │ async function handleParticipantLogin(env, data) {
+             ╵                ~~~~~~~~~~~~~~~~~~~~~~
+  
+    The symbol "handleParticipantLogin" was originally declared here:
+  
+      worker.js:2653:15:
+        2653 │ async function handleParticipantLogin(env, data) {
+             ╵                ~~~~~~~~~~~~~~~~~~~~~~
+  
+    Duplicate top-level function declarations are not allowed in an ECMAScript
+  module. This file is considered to be an ECMAScript module because of the
+  "export" keyword here:
+  
+      worker.js:3613:0:
+        3613 │ export default {
+             ╵ ~~~~~~
+  
+  
+
+
+---
+
+--- 2025-10-02T11:40:39.364Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command errored","timestamp":1759405239364,"properties":{"amplitude_session_id":1759405238767,"amplitude_event_id":1,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["l","local","port"],"argsCombination":"l, local, port","command":"wrangler dev","args":{"port":8000,"local":true,"l":true,"xRemoteBindings":true,"latest":true,"noBundle":false,"remote":false,"r":false,"testScheduled":false,"xVectorizeBindToProd":false,"xImagesLocalMode":false,"script":"<REDACTED>"},"durationMs":689,"durationSeconds":0.689,"durationMinutes":0.011483333333333333,"errorType":"BuildFailure"}}
+---

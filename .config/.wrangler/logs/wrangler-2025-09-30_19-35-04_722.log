@@ -1,0 +1,50 @@
+
+--- 2025-09-30T19:35:05.001Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-09-30_19-35-04_722.log"
+---
+
+--- 2025-09-30T19:35:05.001Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759260905001,"properties":{"amplitude_session_id":1759260904998,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"argsUsed":["file","local"],"argsCombination":"file, local","command":"wrangler d1 execute","args":{"local":true,"file":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"}}}
+---
+
+--- 2025-09-30T19:35:05.021Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-09-30T19:35:05.021Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-09-30T19:35:05.067Z log
+
+ ⛅️ wrangler 4.40.3
+───────────────────
+---
+
+--- 2025-09-30T19:35:05.106Z log
+🌀 Executing on local database DB (your-d1-database-id) from .wrangler/state/v3/d1:
+---
+
+--- 2025-09-30T19:35:05.107Z log
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+---
+
+--- 2025-09-30T19:35:05.958Z log
+
+---
+
+--- 2025-09-30T19:35:06.088Z error
+✘ [ERROR] UNIQUE constraint failed: training_programs.slug: SQLITE_CONSTRAINT
+
+
+---
+
+--- 2025-09-30T19:35:06.088Z debug
+Error: UNIQUE constraint failed: training_programs.slug: SQLITE_CONSTRAINT
+    at D1DatabaseSessionAlwaysPrimary._sendOrThrow (cloudflare-internal:d1-api:128:24)
+    at async D1DatabaseSessionAlwaysPrimary.batch (cloudflare-internal:d1-api:82:23)
+---
+
+--- 2025-09-30T19:35:06.089Z log
+If you think this is a bug then please create an issue at https://github.com/cloudflare/workers-sdk/issues/new/choose
+---

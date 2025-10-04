@@ -1,0 +1,36 @@
+
+--- 2025-10-02T11:22:27.486Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-10-02_11-22-27_109.log"
+---
+
+--- 2025-10-02T11:22:27.486Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759404147486,"properties":{"amplitude_session_id":1759404147483,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["file","local"],"argsCombination":"file, local","command":"wrangler d1 execute","args":{"local":true,"file":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"}}}
+---
+
+--- 2025-10-02T11:22:28.123Z log
+
+ ⛅️ wrangler 4.40.3
+───────────────────
+---
+
+--- 2025-10-02T11:22:28.145Z log
+
+---
+
+--- 2025-10-02T11:22:28.227Z error
+✘ [ERROR] Unable to read SQL text file "../migrations/0004_add_test_sessions.sql". Please check the file path and try again.
+
+
+---
+
+--- 2025-10-02T11:22:28.228Z debug
+Error: Unable to read SQL text file "../migrations/0004_add_test_sessions.sql". Please check the file path and try again.
+    at checkForSQLiteBinary (/home/runner/workspace/node_modules/wrangler/wrangler-dist/cli.js:153256:11)
+    at async executeSql (/home/runner/workspace/node_modules/wrangler/wrangler-dist/cli.js:152952:5)
+    at async Object.handler (/home/runner/workspace/node_modules/wrangler/wrangler-dist/cli.js:153369:28)
+    at async Object.handler (/home/runner/workspace/node_modules/wrangler/wrangler-dist/cli.js:152599:7)
+---
+
+--- 2025-10-02T11:22:28.229Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command errored","timestamp":1759404148229,"properties":{"amplitude_session_id":1759404147483,"amplitude_event_id":1,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["file","local"],"argsCombination":"file, local","command":"wrangler d1 execute","args":{"local":true,"file":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"},"durationMs":785,"durationSeconds":0.785,"durationMinutes":0.013083333333333334,"errorType":"UserError"}}
+---

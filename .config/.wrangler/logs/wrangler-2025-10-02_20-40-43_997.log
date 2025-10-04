@@ -1,0 +1,253 @@
+
+--- 2025-10-02T20:40:44.248Z debug
+🪵  Writing logs to "/home/runner/workspace/.config/.wrangler/logs/wrangler-2025-10-02_20-40-43_997.log"
+---
+
+--- 2025-10-02T20:40:44.248Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command started","timestamp":1759437644247,"properties":{"amplitude_session_id":1759437644246,"amplitude_event_id":0,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"packageManager":"npm","isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["command","local"],"argsCombination":"command, local","command":"wrangler d1 execute","args":{"local":true,"command":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"}}}
+---
+
+--- 2025-10-02T20:40:44.257Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T20:40:44.257Z debug
+.env file not found at "/home/runner/workspace/cloudflare-worker/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-10-02T20:40:44.279Z log
+
+ ⛅️ wrangler 4.40.3 (update available 4.41.0)
+─────────────────────────────────────────────
+---
+
+--- 2025-10-02T20:40:44.296Z log
+🌀 Executing on local database bhumi_consultancy_db (f272169f-61c5-ab0e-ef21-0fc95e193d10) from .wrangler/state/v3/d1:
+---
+
+--- 2025-10-02T20:40:44.296Z log
+🌀 To execute on your remote database, add a --remote flag to your wrangler command.
+---
+
+--- 2025-10-02T20:40:44.885Z log
+🚣 1 command executed successfully.
+---
+
+--- 2025-10-02T20:40:46.318Z log
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ sql                                                                                                                │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE _cf_METADATA (                                                                                        │
+│         key INTEGER PRIMARY KEY,                                                                                   │
+│         value BLOB                                                                                                 │
+│       )                                                                                                            │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE certificates (                                                                                        │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   certificate_id TEXT NOT NULL UNIQUE,                                                                             │
+│   participant_id INTEGER NOT NULL,                                                                                 │
+│   training_program_id INTEGER NOT NULL,                                                                            │
+│   issue_date TIMESTAMP NOT NULL,                                                                                   │
+│   expiry_date TIMESTAMP,                                                                                           │
+│   certificate_path TEXT,                                                                                           │
+│   FOREIGN KEY (participant_id) REFERENCES participants(id),                                                        │
+│   FOREIGN KEY (training_program_id) REFERENCES training_programs(id)                                               │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE contacts (                                                                                            │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   full_name TEXT NOT NULL,                                                                                         │
+│   email TEXT NOT NULL,                                                                                             │
+│   phone TEXT,                                                                                                      │
+│   subject TEXT NOT NULL,                                                                                           │
+│   message TEXT NOT NULL,                                                                                           │
+│   created_at TIMESTAMP NOT NULL,                                                                                   │
+│   status TEXT NOT NULL DEFAULT 'pending'                                                                           │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE d1_migrations(                                                                                        │
+│ 		id         INTEGER PRIMARY KEY AUTOINCREMENT,                                                                      │
+│ 		name       TEXT UNIQUE,                                                                                            │
+│ 		applied_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL                                                            │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE enrollments (                                                                                         │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   participant_id INTEGER NOT NULL,                                                                                 │
+│   training_program_id INTEGER NOT NULL,                                                                            │
+│   payment_id INTEGER,                                                                                              │
+│   enrollment_status TEXT NOT NULL DEFAULT 'pending',                                                               │
+│   payment_status TEXT NOT NULL DEFAULT 'pending',                                                                  │
+│   test_completed INTEGER NOT NULL DEFAULT 0,                                                                       │
+│   test_score INTEGER,                                                                                              │
+│   certificate_issued INTEGER NOT NULL DEFAULT 0,                                                                   │
+│   delivery_mode TEXT NOT NULL,                                                                                     │
+│   enrolled_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,                                                        │
+│   updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,                                                         │
+│   FOREIGN KEY (participant_id) REFERENCES participants(id),                                                        │
+│   FOREIGN KEY (training_program_id) REFERENCES training_programs(id),                                              │
+│   FOREIGN KEY (payment_id) REFERENCES payments(id)                                                                 │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE otp_verifications (                                                                                   │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   email TEXT NOT NULL,                                                                                             │
+│   otp TEXT NOT NULL,                                                                                               │
+│   expires_at TIMESTAMP NOT NULL,                                                                                   │
+│   created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,                                                         │
+│   attempt_type TEXT DEFAULT 'valid'                                                                                │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE participants (                                                                                        │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   participant_id TEXT NOT NULL UNIQUE,                                                                             │
+│   full_name TEXT NOT NULL,                                                                                         │
+│   email TEXT NOT NULL,                                                                                             │
+│   phone TEXT,                                                                                                      │
+│   username TEXT,                                                                                                   │
+│   password TEXT,                                                                                                   │
+│   training_program_id INTEGER,                                                                                     │
+│   enrollment_date TIMESTAMP,                                                                                       │
+│   status TEXT NOT NULL DEFAULT 'active',                                                                           │
+│   participant_type TEXT DEFAULT 'registered',                                                                      │
+│   otp TEXT,                                                                                                        │
+│   otp_expiry TIMESTAMP,                                                                                            │
+│   email_verified INTEGER NOT NULL DEFAULT 0,                                                                       │
+│   FOREIGN KEY (training_program_id) REFERENCES training_programs(id)                                               │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE payments (                                                                                            │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   participant_email TEXT NOT NULL,                                                                                 │
+│   training_program_id INTEGER NOT NULL,                                                                            │
+│   amount INTEGER NOT NULL,                                                                                         │
+│   currency TEXT NOT NULL DEFAULT 'INR',                                                                            │
+│   payment_method TEXT NOT NULL,                                                                                    │
+│   status TEXT NOT NULL DEFAULT 'pending',                                                                          │
+│   transaction_id TEXT,                                                                                             │
+│   transaction_reference TEXT,                                                                                      │
+│   verified_by TEXT,                                                                                                │
+│   payment_notes TEXT,                                                                                              │
+│   delivery_mode TEXT NOT NULL,                                                                                     │
+│   created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,                                                         │
+│   updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP, admin_verified INTEGER DEFAULT 0, verified_at DATETIME, │
+│   FOREIGN KEY (training_program_id) REFERENCES training_programs(id)                                               │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE security_events (                                                                                     │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   event_type TEXT NOT NULL,                                                                                        │
+│   session_id INTEGER,                                                                                              │
+│   participant_id INTEGER,                                                                                          │
+│   test_id INTEGER,                                                                                                 │
+│   details TEXT,                                                                                                    │
+│   severity TEXT DEFAULT 'medium',                                                                                  │
+│   created_at TEXT NOT NULL DEFAULT (datetime('now')),                                                              │
+│   FOREIGN KEY (session_id) REFERENCES test_sessions(id) ON DELETE SET NULL,                                        │
+│   FOREIGN KEY (participant_id) REFERENCES participants(id) ON DELETE SET NULL,                                     │
+│   FOREIGN KEY (test_id) REFERENCES tests(id) ON DELETE SET NULL                                                    │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE services (                                                                                            │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   title TEXT NOT NULL,                                                                                             │
+│   description TEXT NOT NULL,                                                                                       │
+│   icon TEXT NOT NULL,                                                                                              │
+│   features TEXT NOT NULL                                                                                           │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE sqlite_sequence(name,seq)                                                                             │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE test_questions (                                                                                      │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   test_id INTEGER NOT NULL,                                                                                        │
+│   question_text TEXT NOT NULL,                                                                                     │
+│   question_type TEXT NOT NULL CHECK(question_type IN ('multiple_choice', 'true_false', 'short_answer')),           │
+│   options TEXT,                                                                                                    │
+│   correct_answer TEXT,                                                                                             │
+│   points INTEGER NOT NULL DEFAULT 1,                                                                               │
+│   display_order INTEGER NOT NULL DEFAULT 0,                                                                        │
+│   FOREIGN KEY (test_id) REFERENCES tests(id)                                                                       │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE test_sessions (                                                                                       │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   session_token TEXT NOT NULL UNIQUE,                                                                              │
+│   participant_id INTEGER NOT NULL,                                                                                 │
+│   test_id INTEGER NOT NULL,                                                                                        │
+│   enrollment_id INTEGER NOT NULL,                                                                                  │
+│   program_id INTEGER NOT NULL,                                                                                     │
+│   start_time TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,                                                         │
+│   time_limit INTEGER,                                                                                              │
+│   passing_score INTEGER,                                                                                           │
+│   ip_address TEXT,                                                                                                 │
+│   user_agent TEXT,                                                                                                 │
+│   status TEXT NOT NULL DEFAULT 'active',                                                                           │
+│   expires_at TIMESTAMP NOT NULL,                                                                                   │
+│   completed_at TIMESTAMP, browser_fingerprint TEXT,                                                                │
+│   FOREIGN KEY (participant_id) REFERENCES participants(id),                                                        │
+│   FOREIGN KEY (test_id) REFERENCES tests(id),                                                                      │
+│   FOREIGN KEY (enrollment_id) REFERENCES enrollments(id),                                                          │
+│   FOREIGN KEY (program_id) REFERENCES training_programs(id)                                                        │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE test_submissions (                                                                                    │
+│     id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                          │
+│     participant_id INTEGER NOT NULL,                                                                               │
+│     test_id INTEGER NOT NULL,                                                                                      │
+│     enrollment_id INTEGER,                                                                                         │
+│     session_id INTEGER,                                                                                            │
+│     answers TEXT,                                                                                                  │
+│     score REAL,                                                                                                    │
+│     total_points INTEGER,                                                                                          │
+│     passed BOOLEAN DEFAULT 0,                                                                                      │
+│     submitted_at DATETIME DEFAULT CURRENT_TIMESTAMP,                                                               │
+│     FOREIGN KEY (participant_id) REFERENCES participants(id),                                                      │
+│     FOREIGN KEY (test_id) REFERENCES tests(id),                                                                    │
+│     FOREIGN KEY (enrollment_id) REFERENCES enrollments(id),                                                        │
+│     FOREIGN KEY (session_id) REFERENCES test_sessions(id),                                                         │
+│     UNIQUE(participant_id, test_id)                                                                                │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE tests (                                                                                               │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   training_program_id INTEGER NOT NULL,                                                                            │
+│   title TEXT NOT NULL,                                                                                             │
+│   description TEXT,                                                                                                │
+│   passing_score INTEGER NOT NULL DEFAULT 70,                                                                       │
+│   time_limit_minutes INTEGER,                                                                                      │
+│   is_published INTEGER NOT NULL DEFAULT 0,                                                                         │
+│   created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,                                                         │
+│   updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,                                                         │
+│   FOREIGN KEY (training_program_id) REFERENCES training_programs(id)                                               │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE training_programs (                                                                                   │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   title TEXT NOT NULL,                                                                                             │
+│   slug TEXT NOT NULL UNIQUE,                                                                                       │
+│   description TEXT NOT NULL,                                                                                       │
+│   category TEXT NOT NULL,                                                                                          │
+│   duration TEXT NOT NULL,                                                                                          │
+│   price INTEGER NOT NULL,                                                                                          │
+│   online_price INTEGER,                                                                                            │
+│   offline_price INTEGER,                                                                                           │
+│   delivery_mode TEXT NOT NULL DEFAULT 'both',                                                                      │
+│   image_path TEXT                                                                                                  │
+│ )                                                                                                                  │
+├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ CREATE TABLE users (                                                                                               │
+│   id INTEGER PRIMARY KEY AUTOINCREMENT,                                                                            │
+│   username TEXT NOT NULL UNIQUE,                                                                                   │
+│   password TEXT NOT NULL,                                                                                          │
+│   full_name TEXT NOT NULL,                                                                                         │
+│   email TEXT NOT NULL,                                                                                             │
+│   phone TEXT,                                                                                                      │
+│   role TEXT NOT NULL DEFAULT 'user'                                                                                │
+│ )                                                                                                                  │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+---
+
+--- 2025-10-02T20:40:46.320Z debug
+Metrics dispatcher: Posting data {"deviceId":"1d663ae4-ff03-47f5-8ab9-b7c1df77f6da","event":"wrangler command completed","timestamp":1759437646320,"properties":{"amplitude_session_id":1759437644246,"amplitude_event_id":1,"wranglerVersion":"4.40.3","osPlatform":"Linux","osVersion":"#1-NixOS SMP PREEMPT_DYNAMIC Tue Jan  1 00:00:00 UTC 1980","nodeVersion":20,"packageManager":"npm","isFirstUsage":false,"configFileType":"toml","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":["command","local"],"argsCombination":"command, local","command":"wrangler d1 execute","args":{"local":true,"command":"<REDACTED>","xRemoteBindings":true,"json":false,"preview":false,"database":"<REDACTED>"},"durationMs":2095,"durationSeconds":2.095,"durationMinutes":0.03491666666666667}}
+---
